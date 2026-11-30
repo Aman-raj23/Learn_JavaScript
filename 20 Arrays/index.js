@@ -20,14 +20,14 @@
 
 // //-------------Adding and removing element to the array using inbuilt methods-------- 
 
-// let colors = ["Red", "Green", "Blue"];
+let colors = ["Red", "Green", "Blue"];
 
-// colors.push("yellow");      // push() adds a new element to the end of the array
-// colors.pop();               // pop() removes the last element from the array
-// colors.unshift("Pink");     // unshift() adds a new element to the beginning of the array
-// colors.shift();             // shift() removes the first element from the array
+colors.push("yellow");      // push() adds a new element to the end of the array
+colors.pop();               // pop() removes the last element from the array
+colors.unshift("Pink");     // unshift() adds a new element to the beginning of the array
+colors.shift();             // shift() removes the first element from the array
 
-// console.log(colors);        // Output the updated array
+console.log(colors);        // Output the updated array
 
 
 // //-------------Iterating through an array using for loop-------- 
